@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Peh Cun Cisadane</title>
+    <style>
+        body { margin: 0; overflow: hidden; }
+        canvas { display: block; }
+        #controls {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            z-index: 10;
+            background: rgba(255,255,255,0.8);
+            padding: 10px;
+            border-radius: 5px;
+        }
+        button { margin: 2px; padding: 5px 10px; }
+    </style>
+</head>
+<body>
+    <div id="controls">
+    <button id="playPause">Play</button>
+    <button id="stop">Stop</button>
+    <button id="next">Next Scene</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
